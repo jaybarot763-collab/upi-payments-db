@@ -15,10 +15,10 @@ CREATE TABLE payments (
 );
 
 -- 6 invented handles, 4 categories, amounts 20 to 4,000, October 2026 dates
--- Tie example: payment_id 2 and 14 in 'Dining' both have amount_inr = 650.00
+-- Tie example: payment_id 2 and 14 in 'Dining' both have amount_inr = 1250.00
 INSERT INTO payments (payment_id, sender_handle, merchant_category, amount_inr, paid_on) VALUES
     (1,  'asha@fictbank',  'Groceries',  420.00, '2026-10-01'),
-    (2,  'rohan@fictbank', 'Dining',     650.00, '2026-10-02'),
+    (2,  'rohan@fictbank', 'Dining',    1250.00, '2026-10-02'),
     (3,  'meera@novapay',  'Transport',   45.00, '2026-10-02'),
     (4,  'kabir@novapay',  'Utilities', 1850.00, '2026-10-03'),
     (5,  'diya@zenupi',    'Groceries', 1240.00, '2026-10-04'),
@@ -30,7 +30,7 @@ INSERT INTO payments (payment_id, sender_handle, merchant_category, amount_inr, 
     (11, 'diya@zenupi',    'Utilities', 3950.00, '2026-10-10'),
     (12, 'vivek@zenupi',   'Dining',     320.00, '2026-10-11'),
     (13, 'asha@fictbank',  'Dining',     980.00, '2026-10-12'),
-    (14, 'meera@novapay',  'Dining',     650.00, '2026-10-14'),
+    (14, 'meera@novapay',  'Dining',    1250.00, '2026-10-14'),
     (15, 'rohan@fictbank', 'Groceries',  540.00, '2026-10-15'),
     (16, 'kabir@novapay',  'Transport',  260.00, '2026-10-16'),
     (17, 'diya@zenupi',    'Dining',    1120.00, '2026-10-18'),
